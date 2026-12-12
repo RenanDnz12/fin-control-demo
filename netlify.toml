@@ -1,0 +1,19 @@
+[build]
+  # O app agora roda no Cloudflare Workers. Isto faz o Netlify ignorar novos commits (não gasta créditos).
+  ignore = "exit 0"
+  publish = "public"
+  functions = "netlify/functions"
+  command = "echo ok"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "no-cache"

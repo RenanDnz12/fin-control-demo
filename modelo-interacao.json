@@ -1,0 +1,45 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "meu financeiro",
+      "intents": [
+        {
+          "name": "AdicionarAtividadeIntent",
+          "slots": [{ "name": "atividade", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "lembrar de {atividade}",
+            "me lembrar de {atividade}",
+            "me lembre de {atividade}",
+            "anotar {atividade}",
+            "anota {atividade}",
+            "adicionar {atividade}",
+            "marcar {atividade}",
+            "marca {atividade}",
+            "agendar {atividade}",
+            "criar lembrete de {atividade}",
+            "lembrete de {atividade}"
+          ]
+        },
+        {
+          "name": "ListarAtividadesIntent",
+          "slots": [],
+          "samples": [
+            "o que eu tenho hoje",
+            "o que tenho para fazer",
+            "quais são minhas atividades",
+            "minhas próximas atividades",
+            "próximas atividades",
+            "minha agenda",
+            "ler minha agenda"
+          ]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}
